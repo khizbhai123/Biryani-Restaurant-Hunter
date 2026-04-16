@@ -1,0 +1,16 @@
+# Biryani Hunter AI Agent — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Scraping
+selenium>=4.18.0
+webdriver-manager>=4.0.1
+
+# Anthropic Claude AI
+anthropic>=0.25.0
+
+# CLI & Display
+rich>=13.7.0
+argparse
+
+# Utilities
+requests>=2.31.0
